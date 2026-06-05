@@ -1,0 +1,15 @@
+# PyInstaller 构建中间产物
+build/
+*.spec
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 编辑器/系统
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# 说明：dist/ 下的 exe 为发布产物，保留在仓库中以便下载。
